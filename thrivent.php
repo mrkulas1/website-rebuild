@@ -4,6 +4,7 @@
 <?php include 'menu.php';?>
 
 <main class="content">
+    <section class="section">
     <div>
         <h1>Thrivent Choice</h1>
         <p>Through the Thrivent Choice&#174; program, members can help direct where Thrivent Financial distributes 
@@ -17,6 +18,8 @@
             at 1-800-847-4836 and say "Thrivent Choice" when prompted.
         </p>
     </div>
+    </section>
+    <section class="section">
     <div class="container">
         <h1>Thrivent Action Teams</h1>
         <p>Thrivent members have an opportunity to help build even greater impact by forming Action Teams to support 
@@ -48,6 +51,7 @@
             <a href="https://www.thrivent.com/about-us/membership/thrivent-action-teams">Thrivent Action Teams</a>.
         </p>
     </div>
+    </section>
 </main>
 
 <?php include 'footer.php';?>

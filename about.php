@@ -3,8 +3,9 @@
 <?php include 'header2.php';?>
 <?php include 'menu.php';?>
 
-<main>
-    <div class="content" id="about-page">
+<main class="content">
+    <section class="section">
+    <div id="about-page">
         <h1 class="about-header">About Habitat for Humanity Menominee River</h1>
         <p>We are a faith based Christian nonprofit housing ministry.  We believe in helping our neighbor by giving a hand up...
             not a hand out.  There are three components to Habitat for Humanity -- partner families, volunteers, and donors.
@@ -25,6 +26,7 @@
             by the affiliate to construct or renovate additional housing as well as funding our neighborhood revitalization
             program.  We are audited annually.</p>
     </div>
+</section>
 </main>
 
 <?php include 'footer.php';?>

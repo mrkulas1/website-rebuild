@@ -1,8 +1,5 @@
 function openMenu() {
-    var x = document.getElementById("mynavbar");
-    if (x.className === "navbar") {
-        x.className += " responsive";
-    } else {
-        x.className = "navbar"
-    }
+    document
+        .getElementById("mynavbar")
+        .classList.toggle("responsive");
 }

@@ -3,6 +3,7 @@
 <?php include 'header2.php';?>
 <?php include 'menu.php';?>
 <main class="content">
+    <section class="section">
     <div>
         <h1>Core Crew</h1><br>
         <p>We have a dedicated crew of men and women who build the majority of our homes. They work Monday's and Wednesday's
@@ -15,6 +16,7 @@
             HFHMR office at (906) 779-5377 or hfh@habitatmr.com.</p>
 
     </div>
+</section>
 </main>
 <?php include 'footer.php';?>
 <?php include 'closing.php';?>

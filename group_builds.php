@@ -4,6 +4,7 @@
 <?php include 'menu.php';?>
 
 <main class="content">
+    <section class="section">
     <div>
         <h1>So, You Want to Swing a Hammer?</h1>
         <p>We have many opportunities to satisfy the desire to get involved. Whether you're an individual, small group,
@@ -11,8 +12,10 @@
             can change your neighborhood one nail, one board, one day at a time. 
         </p>
     </div>
-    <div class="group-build-flex-con">
-        <div class="group-build-flex-obj">
+    </section>
+    <section class="section">
+    <div class="flex-layout">
+        <div>
             <h2>Team Builds</h2>
             <p>Build your team while building your public image, your community, and most of all a home for a neighbor.
                 Imagine the cooperation required to build walls, install drywall or set a series of trusses. Have you
@@ -24,7 +27,7 @@
             </p>
             <img src="slides/img_forest.jpg"><!--Placeholder image-->
         </div>
-        <div class="group-build-flex-obj">
+        <div>
             <h2>Women's Build</h2>
             <p>A home construction site can be intimidating for some women. It's the number one reason why they don't
                 volunteer. To overcome this problem, we hold an annual Women's Build. The event is sponsored by Lowe's,
@@ -36,22 +39,24 @@
             <img src="slides/img_mountains.jpg"><!-- Placeholder image-->
         </div>
     </div>
-    <div>
-        <h2>Previous Group Builds</h2>
-        <!-- Needs to be completed -->
-        <p>Several organizations built with Habitat in 2022, below are volunteers from BOSS Snowplow (left) and 
-          Maranatha Assembly of God Church (right), two of the many groups who volunteered their time and talent
-          in 2022.
-        </p>
-        <div class="flex-parent">
-          <div class="flex-child-element">
+    </section>
+    <section class="section">
+        <div>
+            <h2>Previous Group Builds</h2>
+            <p>Several organizations built with Habitat in 2022, below are volunteers from BOSS Snowplow (left) and 
+            Maranatha Assembly of God Church (right), two of the many groups who volunteered their time and talent
+            in 2022.
+            </p>
+        </div>
+        <div class="flex-layout">
+          <div>
             <img src="index_images/BOSS Snowplow.jpg" alt="BOSS Snowplow">
           </div>
-          <div class="flex-child-element">
+          <div>
             <img src="index_images/Maranatha Aug 2022.jpg" alt="Maranatha Aug 2022">
           </div>
         </div>
-    </div>
+    </section>
 </main>
 
 <?php include 'footer.php';?>

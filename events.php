@@ -3,7 +3,8 @@
 <?php include 'header2.php';?>
 <?php include 'menu.php';?>
 <main class="content">
-    <div class="container">
+    <section class="section">
+    <div>
         <h1>Volunteer for an Event</h1>
         <p>We have one main fundraising event each year, the "Raise the Roof" golf outing. We thank those who have 
             previously volunteered and are always looking for new volunteers.
@@ -19,10 +20,11 @@
             all the participants for supporting our community and providing the fun.
         </p>
         <p>Our 23rd annual "Raise the Roof" Golf Outing will be held on Thursday, May 29th, 2025 at TimberStone Golf Course.</p>
-        <button class="sponsor-button"><a href="forms/2025 Golf Outing Registration Packet.pdf">Registration Packet</a></button>
+        <button class="button"><a href="forms/2025 Golf Outing Registration Packet.pdf">Registration Packet</a></button>
         <p>Contact <a href="mailto:hfh@habitatmr.com?subject=Golf%20Outing%20Question">hfh@habitatmr.com</a> for more
             information about this great event or to volunteer.</p> 
     </div>
+</section>
 </main>
 <?php include 'footer.php';?>
 <?php include 'closing.php';?>

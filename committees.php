@@ -3,28 +3,32 @@
 <?php include 'header2.php';?>
 <?php include 'menu.php';?>
 <main class="content">
-    <div>
+    <section class="section">
         <h1>Committees</h1>
-        <p>
+        <div class="flex-layout">
+        
+            <p>
             It's informative to view Habitat for Humanity Menominee River not as a monolithic organization that moves as 
             one, but as a collection of interrelated committees that help move the affiliate towards our goal of 
             eliminating poverty housing and improving communities. Each committee is an independent body of volunteers
             that works within defined areas of responsibility. Together we are HFHMR.
-        </p>
-        <p>
+            </p>
+            <p>
             This independence allows volunteers the freedom to find the area where they most want to contribute. A 
             retired contractor may best share their skills in the construction committee. A volunteer with a sales 
             and marketing background may want to help with our ReStore or Fundraising committee. Finding the right 
             place for your skills is our first priority.
-        </p>
-        <p>
+            </p>
+            <p>
             Whether you're an individual, small group, a large business, or other caring organization, there are 
             many ways to become involved in HFHMR's work. Volunteers can join any number of committees. To volunteer
             for these committees or to become a member of our team, stop by our office at 113 S. Milwaukee Ave,
             Kingsford, or contact us at <a href="mailto:hfh@habitatmr.com">hfh@habitatmr.com</a> or (906) 779-5377.
-        </p>
-    </div>
-    <div class="grid-container">
+            </p>
+        </div>
+    </section>
+    <section class="section">
+    <div class="flex-layout">
         <div class="grid1">
             <h2>Construction Committee</h2>
             <p>As you might expect, this committee oversees every facet of our home construction and rehab efforts.
@@ -74,6 +78,7 @@
             </p>
         </div>
     </div>
+    </section>
 </main>
 <?php include 'footer.php';?>
 <?php include 'closing.php';?>

@@ -4,6 +4,7 @@
 <?php include 'menu.php';?>
 
 <main class="content">
+  <section class="section">
   <div>
     <h1>Habitat Information</h1>
     <p>Location: 113 S Milwaukee Avenue, Kingsford MI 49802<br>
@@ -15,8 +16,10 @@
     <h3>ReStore Hours</h3>
     <p>Tuesday - Friday, 10:00AM - 4:00PM<br>Saturday, 10:00AM - 2:00PM</p>
   </div>
-  <div class="flex-parent">
-    <div class="flex-child-element">
+  </section>
+  <section class="section">
+  <div class="flex-layout">
+    <div>
       <h1>Meet Our Board</h1>
       <p><strong>Board President</strong> &mdash; Glenn Costie &mdash; <a href="mailto:boardpresident@habitatmr.com">boardpresident@habitatmr.com</a></p>
       <p>Nancy Finch</p>
@@ -26,17 +29,20 @@
       <p>Aimee Allen</p>
       <p>Carrie Toretta-Partello</p>
     </div>
-    <div class="flex-child-element">
+    <div>
       <img src="headshots/Board Photo 2024.jpg">
       <p>Pictured left to right: Aimee Allen, Dale Polzin, Carrie Toretta-Partello, Glenn Costie, Sandy White, Tom Mackey</p>
     </div>
   </div>
+</section>
+<section class="section">
   <div>
     <h1>Our Crew</h1>
     <p><strong>Executive Director</strong> &mdash; Kathy Kulas &mdash; <a href="mailto:hfh@habitatmr.com">hfh@habitatmr.com</a></p>
     <p><strong>Construction Manager</strong> &mdash; Danny Hemminger</p>
     <p><strong>ReStore Manager</strong> &mdash; Crystal VanHese &mdash; <a href="mailto:restore@habitatmr.com">restore@habitatmr.com</a></p>
   </div>
+</section>
 
     <!--<div class="board-grid-container">
       <div class="member1">Member 1</div>

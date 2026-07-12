@@ -13,43 +13,44 @@
           113 S Milwaukee Avenue, Kingsford, MI 49802</h3>
       </div>-->
 
-      <div class="container">
+      <section class="section">
         <h2>ReStore Donation Dock Hours</h2>
         <h3>Tuesday: 10 AM &mdash; 3 PM</h3>
         <h3>Thursday: 10 AM &mdash; 3 PM</h3>
         <h3>Saturday: 10 AM &mdash; 1 PM</h3>
-      </div>
+      </section>
 
-      <div class="container" style="border: 1px solid black; padding: 1em;">
+      <section class="section featured">
       <img src="index_images/Golf Outing Poster-2.jpg" style="width:100%">
         <br>
-           <h3>Our biggest fundraiser of the year is fast approaching! The golf outing will be held at
+        <h2>Raise the Roof Golf Outing</h2>
+           <p>Our biggest fundraiser of the year is fast approaching! The golf outing will be held at
              TimberStone Golf Course again on Thursday May 21st. Each golfer will receive food and drink tickets
              for the TimberStone bar, drinks cart, and grill.  The registration fee also covers cart and 
              green fees, entry into a door prize raffle, and access to on-course games. Click below to learn more, 
              and to register for this great event. We can't wait to see you on the course!
-           </h3>
+          </p>
            <br>
-            <a href="forms/Raise the Roof Sponsor Packet 2026.pdf" class="index-button">Learn More</a>
+            <a href="forms/Raise the Roof Sponsor Packet 2026.pdf" class="button">Learn More</a><br>
       
+      <h3>Roof Truss Sponsors</h3><br>
       <div class="sponsor-ribbon">
-        <h3>Roof Truss Sponsors</h3>
         <img src="index_images/AMS_Logo-resized.png">
         <img src="index_images/fnbt-resized.png">
         <img src="index_images/First-Bank.png">
         <img src="index_images/Trident-Logo-resized.png">
         <img src="index_images/EmbersLogo.png">
         <img src="index_images/Nicolet-Bank.png">
-      </div>
+      </div><br>
+      <h3>Floor Sponsors</h3><br>
       <div class="sponsor-ribbon">
-        <h3>Floor Sponsors</h3>
         <img src="index_images/resultsbroadcasting.png">
         <img src="index_images/bacco.webp">
       </div>
-      </div>
-      <br>
-            
-      <h1>Habitat Home #52 Construction</h1>
+    </section>
+    <br>
+    <section class="section">  
+      <h2>Habitat Home #52 Construction</h2>
       <div class="w3-content w3-display-container">
         <img class="mySlides fade" src="index_images/House 52 Groundbreaking Resize.jpg" style="width:100%">
         <img class="mySlides fade" src="index_images/House 52 Walls Resize.jpg" style="width:100%">
@@ -69,9 +70,8 @@
 
         </div>
       </div>
-
-      </div>
-      <div style="padding-top: 3em; padding-bottom: 3em;">
+    </section>
+      <section class="section">
         <h2>Community Partnerships:<br>Building a Better Community Together</h2>
         <p>The Dickinson Area Community Foundation helped us to purchase a new tool trailer for our construction
           site. The trailer was wrapped in summer 2022, celebrating our partnership.
@@ -79,7 +79,7 @@
         <div style="text-align: center;"> 
           <img src="index_images/Tool trailer.jpg" style="width: 50%;">
         </div>
-      </div>
+      </section>
     </main>
     <?php include 'footer.php';?> 
     <script>

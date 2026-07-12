@@ -4,6 +4,7 @@
 <?php include 'menu.php';?>
 
 <main class="content">
+    <section class="section">
     <div>
         <h1>Home Ownership</h1>
         <p>HFHMR of Iron Mountain-Kingsford, MI is a community-based organization that works to eliminate poverty housing
@@ -12,28 +13,34 @@
         </p>
         <p>HFHMR has the following requirements for home purchase qualifications.</p>
     </div>
-    <div class="container">
-        <h2>Need</h2>
-        <p>A potential HFHMR family must show they have a need for new housing. A family can show need in several ways.</p>
-        <ul>
-            <li>Current living conditions are substandard</li>
-            <li>Current living conditions are too small for the family's needs</li>
-            <li>The home creates a financial hardship for the family</li>
-        </ul>
+    </section>
+    <section class="section featured">
+    <div class="flex-layout">
+        <div>
+            <h2>Need</h2>
+            <p>A potential HFHMR family must show they have a need for new housing. A family can show need in several ways.</p>
+            <ul>
+                <li>Current living conditions are substandard</li>
+                <li>Current living conditions are too small for the family's needs</li>
+                <li>The home creates a financial hardship for the family</li>
+            </ul>
+        </div>
+        <div>
+            <h2>Willingness to Partner</h2>
+            <p>Families must be willing to partner with HFHMR while their home is being built. Specifically, each adult 
+                member of the family must volunteer 200 hours to the building of the home.
+            </p>
+        </div>
     </div>
-    <div>
-        <h2>Willingness to Partner</h2>
-        <p>Families must be willing to partner with HFHMR while their home is being built. Specifically, each adult 
-            member of the family must volunteer 200 hours to the building of the home.
-        </p>
-    </div>
+    </section>
+    <section class="section">
     <div>
         <h2>Ability to Pay</h2>
         <p>A HFHMR mortgage is about $1,000 per month. An applying family must be able to show that they can afford
             this payment. In addition, family income may not exceed these maximum income guidelines (60% AMI).
         </p>
         <div class="income-table">
-            <table class="income-reqs">
+            <table class="table">
                 <tr>
                     <th><strong>Family Size</strong></th>
                     <th><strong>Maximum Annual Family Income for Dickinson County</strong></th>
@@ -52,7 +59,7 @@
                 <tr>
                     <td>3</td>
                     <td>$44,880</td>
-                    <td>$44,290</td>
+                    <td>$44,280</td>
                 </tr>
                 <tr>
                     <td>4</td>
@@ -61,7 +68,7 @@
                 </tr>
                 <tr>
                     <td>5</td>
-                    <td>$53,580</td>
+                    <td>$53,880</td>
                     <td>$53,100</td>
                 </tr>
                 <tr>
@@ -69,15 +76,29 @@
                     <td>$57,840</td>
                     <td>$57,060</td>
                 </tr>
+                <tr>
+                    <td>7</td>
+                    <td>$61,860</td>
+                    <td>$60,960</td>
+                </tr>
+                <tr>
+                    <td>8</td>
+                    <td>$65,820</td>
+                    <td>$64,920</td>
+                </tr>
            </table>
         </div>
     </div>
+    </section>
+    <section class="section">
     <div>
         <h2>Apply Today</h2>
-        <p><a href="forms/2018 Application with letter.pdf" target="_blank">Click here</a> to download an application and apply 
+        <p>Click below to download an application and apply 
            for a home today!
         </p>
+        <a class="button" href="forms/2018 Application with letter.pdf" target="_blank">Application Download</a>
     </div>
+    </section>
 </main>
 
 <?php include 'footer.php';?>
