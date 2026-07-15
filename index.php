@@ -21,32 +21,10 @@
       </section>
 
       <section class="section featured">
-      <img src="index_images/Golf Outing Poster-2.jpg" style="width:100%">
-        <br>
-        <h2>Raise the Roof Golf Outing</h2>
-           <p>Our biggest fundraiser of the year is fast approaching! The golf outing will be held at
-             TimberStone Golf Course again on Thursday May 21st. Each golfer will receive food and drink tickets
-             for the TimberStone bar, drinks cart, and grill.  The registration fee also covers cart and 
-             green fees, entry into a door prize raffle, and access to on-course games. Click below to learn more, 
-             and to register for this great event. We can't wait to see you on the course!
+        <h2>Office Closure</h2>
+           <p>The Habitat office will be closed from Friday, July 17th to Sunday, July 26th,
+            and will reopen on Monday, July 27th.
           </p>
-           <br>
-            <a href="forms/Raise the Roof Sponsor Packet 2026.pdf" class="button">Learn More</a><br>
-      
-      <h3>Roof Truss Sponsors</h3><br>
-      <div class="sponsor-ribbon">
-        <img src="index_images/AMS_Logo-resized.png">
-        <img src="index_images/fnbt-resized.png">
-        <img src="index_images/First-Bank.png">
-        <img src="index_images/Trident-Logo-resized.png">
-        <img src="index_images/EmbersLogo.png">
-        <img src="index_images/Nicolet-Bank.png">
-      </div><br>
-      <h3>Floor Sponsors</h3><br>
-      <div class="sponsor-ribbon">
-        <img src="index_images/resultsbroadcasting.png">
-        <img src="index_images/bacco.webp">
-      </div>
     </section>
     <br>
     <section class="section">  

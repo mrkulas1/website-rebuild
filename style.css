@@ -228,12 +228,8 @@ img{
     width:min(1100px,100%);
     margin:auto;
     padding:1rem;
+    text-align: center;
 }
-
-.content{
-  text-align: center;
-}
-
 
 .sticky {
   position: sticky;
@@ -323,6 +319,7 @@ img{
 
 .hosting-text {
   font-size: 12px;
+  align-items: center;
 }
 
 .footer-text {
