@@ -15,18 +15,10 @@
 
       <section class="section">
         <h2>ReStore Donation Dock Hours</h2>
-        <h3>Tuesday: 10 AM &mdash; 3 PM</h3>
-        <h3>Thursday: 10 AM &mdash; 3 PM</h3>
+        <h3>Tuesday - Friday: 10 AM &mdash; 3 PM</h3>
         <h3>Saturday: 10 AM &mdash; 1 PM</h3>
       </section>
 
-      <section class="section featured">
-        <h2>Office Closure</h2>
-           <p>The Habitat office will be closed from Friday, July 17th to Sunday, July 26th,
-            and will reopen on Monday, July 27th.
-          </p>
-    </section>
-    <br>
     <section class="section">  
       <h2>Habitat Home #52 Construction</h2>
       <div class="w3-content w3-display-container">
@@ -54,8 +46,8 @@
         <p>The Dickinson Area Community Foundation helped us to purchase a new tool trailer for our construction
           site. The trailer was wrapped in summer 2022, celebrating our partnership.
         </p>
-        <div style="text-align: center;"> 
-          <img src="index_images/Tool trailer.jpg" style="width: 50%;">
+        <div> 
+          <img src="index_images/Tool trailer.jpg">
         </div>
       </section>
     </main>
