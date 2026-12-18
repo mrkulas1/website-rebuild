@@ -4,6 +4,12 @@
 <?php include 'menu.php';?>
     <main class="content">
       <div>
+      <section class="section.featured">
+        <h2>Merry Christmas!</h2>
+        <h3>The ReStore will be closed on December 24, 2026, and will re-open on January 4, 2027.<br>The Habitat office
+            will be closed December 24 and 25.</h3><br>
+        <h3>Starting in January, pickups will be on Wednesdays and Fridays</h3>
+      </section>
 
       <!--<div class="container">
         <h1>Interested in applying for a home?</h1>
